@@ -1,4 +1,6 @@
-## Hi there 👋
+# Welcome, I'm Gladys 👋
+
+![Profile Views](https://komarev.com/ghpvc/?username=gladysfrank&color=ff69b4)
 
 <!--
 **gladysfrank/gladysfrank** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
